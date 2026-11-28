@@ -79,7 +79,7 @@
       "repo": "home-gallery",
       "icon": "🖼️",
       "readme_show_pages": false,
-      "githubio_show_pages": false,
+      "githubio_show_pages": true,
       "githubio_show_repo": false,
       "description": "[HomeGallery](https://github.com/xemle/home-gallery) fork with folder-based albums, an 'On This Day' page, and list and grid layouts"
     },
@@ -151,8 +151,8 @@
       "repo": "PowerTimer",
       "icon": "🔋",
       "readme_show_pages": false,
-      "githubio_show_pages": false,
-      "githubio_show_repo": true,
+      "githubio_show_pages": true,
+      "githubio_show_repo": false,
       "description": "small Windows shut down timer"
     }
   ]
